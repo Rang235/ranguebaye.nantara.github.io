@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mission 2 ERIS : conception et réalisation d'une infrastructure sécurisée et résiliente pour la Clinique LE CHÂTELET.">
+  <title>Mission 2 — Infrastructure sécurisée | Ranguebaye Nantara</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <style>
+    :root{--m2-blue:#1769aa;--m2-ink:#172b45;--m2-muted:#5e6d80;--m2-line:#dce5ef;--m2-bg:#f5f7fb}
+    body{background:var(--m2-bg);color:#243247;font-family:Inter,Arial,sans-serif}
+    .m2-hero{padding:125px 0 64px;background:linear-gradient(135deg,#fff 0%,#edf5fc 100%);border-bottom:1px solid var(--m2-line)}
+    .m2-hero h1{font-size:clamp(2rem,4vw,3.4rem);line-height:1.12;color:var(--m2-ink);max-width:900px;margin:20px 0}
+    .m2-hero p{max-width:820px;color:var(--m2-muted);font-size:1.08rem}
+    .m2-eyebrow{font-size:.78rem;letter-spacing:.13em;text-transform:uppercase;font-weight:800;color:var(--m2-blue)}
+    .m2-meta,.m2-tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+    .m2-pill{padding:7px 12px;border:1px solid #d6e7f5;border-radius:30px;background:#fff;color:#315675;font-size:.84rem}
+    .m2-section{padding:58px 0}
+    .m2-section:nth-of-type(even){background:#edf2f8}
+    .m2-section h2{color:var(--m2-ink);font-size:1.65rem;margin:0 0 18px}
+    .m2-lead{max-width:900px;color:var(--m2-muted);font-size:1.02rem}
+    .m2-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:24px}
+    .m2-card{background:#fff;border:1px solid var(--m2-line);border-radius:14px;padding:22px;box-shadow:0 6px 22px rgba(24,49,78,.045)}
+    .m2-card h3{color:var(--m2-ink);font-size:1rem;margin:0 0 9px}
+    .m2-card p,.m2-card li{color:var(--m2-muted);font-size:.93rem}
+    .m2-kpi{font-size:2rem;font-weight:800;color:var(--m2-blue);line-height:1.2}
+    .m2-kpi-label{color:var(--m2-muted);font-size:.85rem;margin-top:6px}
+    .m2-table-wrap{overflow-x:auto;background:#fff;border:1px solid var(--m2-line);border-radius:12px;margin-top:22px}
+    .m2-table{border-collapse:collapse;width:100%;min-width:650px;font-size:.9rem}
+    .m2-table th,.m2-table td{padding:12px 14px;text-align:left;border-bottom:1px solid #e8edf3}
+    .m2-table th{background:#edf3f8;color:#203b58}
+    .m2-table td{color:#526276}
+    .m2-status{display:inline-block;padding:4px 9px;border-radius:20px;background:#fff4df;color:#8a5a12;font-size:.78rem;font-weight:700}
+    .m2-note{padding:18px 20px;border:1px solid #f0d8a8;background:#fff9ed;border-radius:12px;color:#76551f;margin-top:22px}
+    .m2-architecture{width:100%;border-radius:12px;border:1px solid var(--m2-line);background:#fff;margin-top:18px}
+    .m2-back{display:inline-flex;margin-top:28px;color:var(--m2-blue);font-weight:700;text-decoration:none}
+    @media(max-width:800px){.m2-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.m2-hero{padding:105px 0 48px}}
+    @media(max-width:560px){.m2-grid{grid-template-columns:1fr}.m2-section{padding:42px 0}.m2-meta{gap:7px}}
+  </style>
+</head>
+<body>
+<nav class="nav">
+  <div class="container">
+    <a href="../index.html" class="nav-logo">RN · Portfolio</a>
+    <ul class="nav-links">
+      <li><a href="../index.html#competences">Compétences</a></li>
+      <li><a href="../index.html#experience">Expérience</a></li>
+      <li><a href="../index.html#projets">Projets</a></li>
+      <li><a href="../index.html#contact">Contact</a></li>
+    </ul>
+    <div class="nav-burger" id="burger"><span></span><span></span><span></span></div>
+  </div>
+  <div class="nav-mobile" id="nav-mobile">
+    <a href="../index.html#competences">Compétences</a><a href="../index.html#experience">Expérience</a>
+    <a href="../index.html#projets">Projets</a><a href="../index.html#contact">Contact</a>
+  </div>
+</nav>
+
+<header class="m2-hero">
+ <div class="container">
+  <a href="../index.html#projets" class="project-back">← Retour aux projets</a>
+  <div class="m2-eyebrow">Mastère ERIS · Mission 2 · RNCP39781 · 2026</div>
+  <h1>Conception et réalisation d’une infrastructure sécurisée et résiliente</h1>
+  <p>Étude et déploiement d’un système d’information segmenté, supervisé et résilient dans le contexte pédagogique de la Clinique LE CHÂTELET. Le projet met en œuvre la défense en profondeur, le moindre privilège et la continuité des services essentiels.</p>
+  <div class="m2-meta">
+   <span class="m2-pill">🏥 Clinique LE CHÂTELET — environnement de laboratoire</span>
+   <span class="m2-pill">🖥 VMware Workstation</span>
+   <span class="m2-pill">📅 Session 2026 · Rapport remis le 03/12/2026</span>
+  </div>
+  <div class="m2-tags">
+   <span class="m2-pill">pfSense / CARP</span><span class="m2-pill">VLAN &amp; DMZ</span><span class="m2-pill">Windows Server 2022</span>
+   <span class="m2-pill">Active Directory</span><span class="m2-pill">OpenVPN / TOTP</span><span class="m2-pill">Zabbix</span>
+   <span class="m2-pill">Syslog / Wazuh</span><span class="m2-pill">Ansible</span><span class="m2-pill">Terraform</span>
+  </div>
+ </div>
+</header>
+
+<main>
+<section class="m2-section">
+ <div class="container">
+  <div class="m2-eyebrow">01 · Contexte et problématique</div>
+  <h2>Un SI de santé à cloisonner et rendre résilient</h2>
+  <p class="m2-lead">Le scénario part d’un système client/serveur monolithique, d’une authentification insuffisamment centralisée, de droits locaux trop étendus et d’une architecture réseau peu structurée. La problématique consiste à concevoir une infrastructure administrable et supervisée, qui limite les déplacements latéraux, contrôle les accès distants et maintient les services essentiels lors d’une panne.</p>
+  <div class="m2-grid">
+   <article class="m2-card"><h3>Protection</h3><p>Réduire la surface d’attaque par le cloisonnement des zones, le filtrage inter-réseaux et la micro-segmentation.</p></article>
+   <article class="m2-card"><h3>Identités et accès</h3><p>Centraliser les comptes et les stratégies dans Active Directory, durcir les privilèges et sécuriser le VPN.</p></article>
+   <article class="m2-card"><h3>Continuité</h3><p>Préparer la reprise des services par la haute disponibilité des pare-feu, la redondance AD et les sauvegardes.</p></article>
+  </div>
+ </div>
+</section>
+
+<section class="m2-section">
+ <div class="container">
+  <div class="m2-eyebrow">02 · Architecture</div>
+  <h2>Une infrastructure organisée en zones de sécurité</h2>
+  <p class="m2-lead">Deux pare-feu pfSense en haute disponibilité CARP assurent le routage et le filtrage. Les segments sont matérialisés par des réseaux VMnet dans VMware ; les commutateurs Cisco figurent dans la topologie logique.</p>
+  <div class="m2-grid">
+   <article class="m2-card"><div class="m2-kpi">2</div><div class="m2-kpi-label">Pare-feu pfSense · MASTER / BACKUP</div></article>
+   <article class="m2-card"><div class="m2-kpi">6</div><div class="m2-kpi-label">Zones principales : administration, utilisateurs, serveurs, supervision, DMZ et VPN</div></article>
+   <article class="m2-card"><div class="m2-kpi">2</div><div class="m2-kpi-label">Contrôleurs de domaine Windows Server 2022</div></article>
+  </div>
+  <div class="m2-table-wrap">
+   <table class="m2-table"><thead><tr><th>Zone</th><th>VLAN</th><th>Sous-réseau</th><th>Usage</th></tr></thead><tbody>
+    <tr><td>Administration</td><td>10</td><td>10.20.10.0/24</td><td>Postes et outils d’administration</td></tr>
+    <tr><td>Utilisateurs</td><td>20</td><td>10.20.20.0/24</td><td>Postes clients</td></tr>
+    <tr><td>Serveurs</td><td>30</td><td>10.20.30.0/24</td><td>AD DS, DNS, DHCP et services internes</td></tr>
+    <tr><td>Supervision &amp; sécurité</td><td>40</td><td>10.20.40.0/24</td><td>Zabbix, Syslog et Wazuh</td></tr>
+    <tr><td>DMZ</td><td>70</td><td>10.20.70.0/24</td><td>Serveur web isolé</td></tr>
+    <tr><td>VPN</td><td>60</td><td>10.20.60.0/24</td><td>Pool des clients OpenVPN</td></tr>
+   </tbody></table>
+  </div>
+  <div class="m2-note">Le rapport précise que le laboratoire fonctionne sur un hôte Windows 11 unique (Intel Core i5, 16 Go de RAM). La haute disponibilité CARP couvre la panne d’un pare-feu, mais pas celle de l’hôte physique.</div>
+ </div>
+</section>
+
+<section class="m2-section">
+ <div class="container">
+  <div class="m2-eyebrow">03 · Réseau et sécurité</div>
+  <h2>Filtrage, micro-segmentation et accès distant</h2>
+  <div class="m2-grid">
+   <article class="m2-card"><h3>Politique de filtrage</h3><p>Refus par défaut, règles explicites par interface et journalisation des flux bloqués. La DMZ est isolée des réseaux internes.</p></article>
+   <article class="m2-card"><h3>Haute disponibilité</h3><p>CARP pour les VIP, pfsync pour les états de connexion et XMLRPC pour synchroniser la configuration entre les pare-feu.</p></article>
+   <article class="m2-card"><h3>VPN administrateur</h3><p>OpenVPN en UDP 1194, certificats clients, annuaire lab.local et code TOTP ; accès limité aux sous-réseaux Administration et Serveurs.</p></article>
+  </div>
+  <div class="m2-table-wrap"><table class="m2-table"><thead><tr><th>Élément</th><th>Configuration documentée</th></tr></thead><tbody>
+   <tr><td>Passerelles virtuelles</td><td>VIP CARP en .254 sur les zones desservies</td></tr>
+   <tr><td>Synchronisation HA</td><td>Réseau dédié 172.16.0.0/30 pour pfsync (plan de référence)</td></tr>
+   <tr><td>VPN</td><td>OpenVPN · UDP 1194 · AES-256-GCM · TLS 1.2 minimum</td></tr>
+   <tr><td>Authentification</td><td>Certificat client + identifiant/mot de passe + TOTP</td></tr>
+  </tbody></table></div>
+ </div>
+</section>
+
+<section class="m2-section">
+ <div class="container">
+  <div class="m2-eyebrow">04 · Systèmes et supervision</div>
+  <h2>Active Directory, Zabbix, Syslog et Wazuh</h2>
+  <div class="m2-grid">
+   <article class="m2-card"><h3>Active Directory</h3><p>Domaine lab.local avec DC1 (10.20.30.10) et DC2 (10.20.30.11), DNS intégré, DHCP en basculement, OU, GPO, modèle d’administration en tiers et Windows LAPS.</p></article>
+   <article class="m2-card"><h3>Zabbix 7.0</h3><p>Supervision des pare-feu via SNMP et des serveurs via agents. Tableaux de bord, seuils et alertes sur disponibilité, ressources et services.</p></article>
+   <article class="m2-card"><h3>Syslog &amp; Wazuh</h3><p>Centralisation des journaux pfSense et systèmes, puis analyse des événements de sécurité dans Wazuh pour compléter la supervision.</p></article>
+  </div>
+  <p class="m2-lead" style="margin-top:20px">La plateforme de supervision est décrite avec PostgreSQL, Nginx et PHP-FPM. Le rapport mentionne la collecte Syslog en UDP/TCP 514, les agents Zabbix (10050/10051) et SNMP (161/UDP).</p>
+ </div>
+</section>
+
+<section class="m2-section">
+ <div class="container">
+  <div class="m2-eyebrow">05 · Résultats de recette</div>
+  <h2>Des tests documentés, avec leurs limites</h2>
+  <div class="m2-grid">
+   <article class="m2-card"><div class="m2-kpi">10/10</div><div class="m2-kpi-label">Tests réseau déclarés conformes dans la section segmentation</div></article>
+   <article class="m2-card"><div class="m2-kpi">8/8</div><div class="m2-kpi-label">Tests de supervision déclarés conformes</div></article>
+   <article class="m2-card"><div class="m2-kpi">9/9</div><div class="m2-kpi-label">Tests VPN déclarés conformes dans le tableau de recette</div></article>
+  </div>
+  <div class="m2-table-wrap"><table class="m2-table"><thead><tr><th>Contrôle</th><th>Résultat rapporté</th><th>Précision</th></tr></thead><tbody>
+   <tr><td>Bascule CARP</td><td>FW2 prend le rôle MASTER ; quelques secondes</td><td>Test de panne du pare-feu documenté</td></tr>
+   <tr><td>Filtrage inter-zones</td><td>Flux autorisés et refusés vérifiés</td><td>10 tests réseau conformes</td></tr>
+   <tr><td>Supervision</td><td>Détection de pannes simulées en moins de 3 minutes</td><td>8 tests de supervision conformes</td></tr>
+   <tr><td>VPN</td><td>Certificat, identifiants, TOTP et restrictions d’accès testés</td><td>Le rapport demande de joindre la preuve du second facteur TOTP</td></tr>
+  </tbody></table></div>
+  <div class="m2-note"><strong>Transparence sur le périmètre :</strong> le rapport identifie aussi des éléments qui ne doivent pas être présentés comme validés définitivement. La restauration d’une VM n’est pas démontrée ; la perte de SUPERVISION_01 reste à tester ; l’installation applicative de GLPI est à confirmer ; plusieurs cas de recette de micro-segmentation sont encore « à prouver ». Le rapport demande également une preuve explicite de l’intégration TOTP.</div>
+ </div>
+</section>
+
+<section class="m2-section">
+ <div class="container">
+  <div class="m2-eyebrow">06 · Résilience et automatisation</div>
+  <h2>PRA/PCA, sauvegardes et infrastructure reproductible</h2>
+  <div class="m2-grid">
+   <article class="m2-card"><h3>Objectifs de reprise</h3><p>RPO/RTO cibles définis pour AD/DNS, pare-feu, serveur web, Zabbix, Wazuh et poste client.</p></article>
+   <article class="m2-card"><h3>Sauvegarde à froid</h3><p>Copie de six machines virtuelles vers D:\BACKUP_MISSION_ERIS. CLIENT_01 a été exclue pour respecter la capacité du disque cible.</p></article>
+   <article class="m2-card"><h3>Automatisation</h3><p>Ansible est prévu pour la configuration des systèmes Linux ; Terraform pour décrire les ressources compatibles. Les extraits et preuves d’exécution restent à compléter dans le rapport.</p></article>
+  </div>
+  <p class="m2-lead" style="margin-top:20px">Les pistes d’industrialisation identifiées sont la répartition des pare-feu sur deux hôtes, une copie de sauvegarde externe et immuable, des tests réguliers de restauration, des clés FIDO2 et une chaîne CI pour Ansible/Terraform.</p>
+ </div>
+</section>
+
+<section class="m2-section">
+ <div class="container">
+  <div class="m2-eyebrow">07 · Compétences mobilisées</div>
+  <h2>Compétences techniques et démarche projet</h2>
+  <div class="m2-grid">
+   <article class="m2-card"><h3>Réseaux &amp; sécurité</h3><p>Segmentation, adressage, filtrage, NAT, DMZ, micro-segmentation, haute disponibilité CARP/pfsync.</p></article>
+   <article class="m2-card"><h3>Administration systèmes</h3><p>Windows Server 2022, AD DS, DNS, DHCP, GPO, LAPS, Ubuntu Server, Nginx et UFW.</p></article>
+   <article class="m2-card"><h3>Cybersécurité &amp; exploitation</h3><p>OpenVPN, PKI, MFA TOTP, Zabbix, SNMP, Syslog, Wazuh, sauvegarde, PRA/PCA et documentation.</p></article>
+  </div>
+  <a class="m2-back" href="../index.html#projets">← Retour à l’ensemble des projets</a>
+ </div>
+</section>
+</main>
+
+<footer><p>Ranguebaye Nantara · Mastère Expert Réseaux, Infrastructures &amp; Sécurité · IMIE Paris</p></footer>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>
