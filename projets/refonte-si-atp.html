@@ -108,6 +108,8 @@
    <article class="atp-card"><h3>Industrialisation</h3><p>Le déploiement reste en partie manuel et scripté. Le rapport préconise Ansible, une gestion centralisée des tickets ITSM et une sauvegarde externe immuable.</p></article>
    <article class="atp-card"><h3>Durcissement &amp; PRA</h3><p>Généraliser le hardening ANSSI/CIS, le chiffrement au repos, la vérification des sauvegardes et les exercices réguliers de restauration.</p></article>
   </div>
+ </div>
+</section>
 
 <section class="atp-wrap">
  <div class="atp-eyebrow">05 · Architecture cible</div>
@@ -176,13 +178,13 @@
   <text x="748" y="340" fill="#2563eb" font-size="9" font-weight="700">IPsec / VPN L2</text>
   <text x="40" y="640" fill="#64748b" font-size="9">Sécurité transverse : Default Deny · filtrage inter-VLAN · journaux Syslog → Wazuh · métriques → Zabbix · sauvegardes et tests de reprise.</text>
  </svg>
- </div>
  <div class="atp-note"><b>Chemin d’accès nomade :</b> OpenVPN → authentification annuaire → bastion XRDP du VLAN 30 → applications autorisées. Le rapport précise le blocage de l’accès direct depuis le pool VPN vers les réseaux internes et le VLAN serveurs.</div>
+</div>
 </section>
 
+<div class="atp-wrap" style="padding-top:0;padding-bottom:48px">
   <a class="atp-back" href="../index.html#projets">← Retour à l’ensemble des projets</a>
- </div>
-</section>
+</div>
 </main>
 <footer><p>Ranguebaye Nantara · Mastère Expert Réseaux, Infrastructures &amp; Sécurité · IMIE Paris</p></footer>
 <script src="../assets/js/main.js"></script>
