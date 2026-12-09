@@ -76,6 +76,17 @@
     .v30 { background: rgba(255,160,80,0.15); color: #FFBC90; border: 1px solid rgba(255,160,80,0.3); }
     .v40 { background: rgba(80,200,120,0.15); color: #90E8B0; border: 1px solid rgba(80,200,120,0.3); }
     .v70 { background: rgba(160,80,255,0.15); color: #CCA8FF; border: 1px solid rgba(160,80,255,0.3); }
+
+    .report-cta { margin-top: 26px; padding: 20px 22px; border: 1px solid rgba(74,154,232,.28); border-radius: 14px; background: linear-gradient(120deg, rgba(11,110,196,.14), rgba(74,154,232,.06)); display: flex; align-items: center; justify-content: space-between; gap: 18px; flex-wrap: wrap; }
+    .report-cta-copy { flex: 1 1 280px; }
+    .report-cta-title { color: var(--white); font-size: 15px; font-weight: 700; margin-bottom: 5px; }
+    .report-cta-desc { color: var(--muted); font-size: 13px; line-height: 1.6; }
+    .report-cta-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+    .report-cta-btn { display: inline-flex; align-items: center; justify-content: center; gap: 9px; padding: 11px 16px; border-radius: 8px; background: var(--imie-blue); color: #fff; font-size: 13px; font-weight: 700; text-decoration: none; transition: transform .2s, filter .2s; }
+    .report-cta-btn:hover { transform: translateY(-2px); filter: brightness(1.08); }
+    .report-cta-btn.secondary { background: transparent; border: 1px solid var(--border); color: var(--imie-light); }
+    @media (max-width: 600px) { .report-cta { padding: 17px; } .report-cta-actions, .report-cta-btn { width: 100%; } }
+
   </style>
 </head>
 <body>
@@ -120,6 +131,16 @@
         <span class="tag-purple">Active Directory</span><span class="tag-purple">OpenVPN AES-256-GCM</span>
         <span class="tag-purple">Zabbix 6.4</span><span class="tag-purple">Wazuh 4.7 SIEM</span>
         <span class="tag-purple">Nginx TLS</span><span class="tag-purple">ANSSI</span><span class="tag-purple">RGPD</span>
+      </div>
+      <div class="report-cta" aria-label="Rapport complet de la Mission 1">
+        <div class="report-cta-copy">
+          <div class="report-cta-title"><i class="fa-solid fa-file-pdf" style="color:#ff7777;margin-right:8px;"></i>Rapport complet — PEP Mission 1</div>
+          <div class="report-cta-desc">Consulter le rapport de projet original (PDF) : contexte, architecture, configurations, réalisations techniques, résultats et perspectives.</div>
+        </div>
+        <div class="report-cta-actions">
+          <a class="report-cta-btn" href="rapport-mission-1.pdf" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-book-open"></i> Consulter le rapport</a>
+          <a class="report-cta-btn secondary" href="rapport-mission-1.pdf" download><i class="fa-solid fa-download"></i> Télécharger le PDF</a>
+        </div>
       </div>
     </div>
   </div>
