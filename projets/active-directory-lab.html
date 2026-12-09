@@ -7,6 +7,64 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
   <link rel="stylesheet" href="../assets/css/style.css"/>
+
+<style id="portfolio-modern-theme">
+:root{
+ --bg:#f5f7fb!important;--bg2:#edf2f8!important;--bg3:#e8eef5!important;--bg4:#fff!important;
+ --card:#fff!important;--border:#dce5ef!important;--border2:#e5ebf2!important;
+ --text:#243247!important;--text2:#5e6d80!important;--text3:#718196!important;--white:#172b45!important;
+ --accent:#1769aa!important;--accent2:#2878bd!important;--accent3:#2878bd!important;
+ --imie-blue:#1769aa!important;--imie-light:#2878bd!important;--imie-purple:#4357a8!important;
+ --azure:#1769aa!important;--azure-l:#2878bd!important;--m365:#b94a1b!important;--m365-l:#c65a2a!important;
+ --green:#16794b!important;--gold:#a86a12!important;--warn:#b85a24!important;
+}
+html{scroll-behavior:smooth}
+body{background:#f5f7fb!important;color:#243247!important;font-family:Inter,Arial,sans-serif!important;line-height:1.75}
+body::before,body::after{display:none!important}
+a{transition:color .2s ease,border-color .2s ease,background .2s ease}
+.hero,.project-hero{background:linear-gradient(135deg,#fff 0%,#f1f6fb 100%)!important;color:#172b45!important}
+.hero-bg,.hero-glow{background:radial-gradient(ellipse at 50% 40%,rgba(23,105,170,.10),transparent 68%)!important}
+.hero-grid{opacity:.22!important}
+.hero-title,.hero h1,.project-hero h1,.section-title,.sh-title{color:#172b45!important}
+.hero-subtitle,.project-hero p,.hero-meta,.meta-item{color:#5e6d80!important}
+.hero-badge,.chip,.hero-tag{background:#edf5fc!important;border-color:#d6e7f5!important;color:#155b91!important}
+.nav,.nav-back{background:rgba(255,255,255,.96)!important;border-color:#dce5ef!important;box-shadow:0 4px 18px rgba(24,49,78,.06)!important;backdrop-filter:blur(14px)}
+.back-btn,.nav-breadcrumb,.nav-a{color:#52657a!important}
+.back-btn:hover,.nav-a:hover{color:#1769aa!important}
+.section,.project-content,main{background:transparent!important;color:#243247!important}
+.section:nth-child(even),.bg-alt{background:#edf2f8!important}
+.section-title,.section-header h2,.content-section h2,.cs h2{color:#172b45!important}
+p,.prose,.cb,.card-body,.content-section p,.content-section li,.cs p,.cs li{color:#526276}
+.card,.tp-block,.info-card,.split-card,.toc,.coming-soon-box,.kpi,.meta-pill,.panel,.box,.content-card{
+ background:#fff!important;border-color:#dce5ef!important;color:#243247!important;
+ box-shadow:0 6px 22px rgba(24,49,78,.045)!important;
+}
+.card:hover,.tp-block:hover{border-color:#a9c8e1!important}
+.card-title,.tp-title,.info-card-title,.ct,.project-title{color:#172b45!important}
+.tag,.tag-purple,.chip,.member,.badge{border-radius:999px}
+.tag,.tag-purple{background:#edf5fc!important;border-color:#d6e7f5!important;color:#28435e!important}
+.btn,.back-btn{border-radius:9px}
+.btn-primary{background:linear-gradient(135deg,#1769aa,#4357a8)!important;color:#fff!important;border:0!important}
+.btn-secondary,.btn-outline{background:#fff!important;border:1px solid #cbd8e5!important;color:#24547d!important}
+.btn-primary:hover,.btn-secondary:hover,.btn-outline:hover{filter:brightness(.97);transform:translateY(-1px)}
+.status-done,.badge.ok{background:#eaf7f0!important;border-color:#c7e8d5!important;color:#176b43!important}
+footer,.footer{background:#fff!important;border-top:1px solid #dce5ef!important;color:#64758a!important}
+.footer-sub,.footer p{color:#64758a!important}
+table{border-color:#dce5ef!important}
+th{background:#edf3f8!important;color:#203b58!important}
+td{color:#526276!important;border-color:#e4ebf2!important}
+pre,code,.code,.terminal,.code-block{background:#172b45!important;color:#e8f1fa!important;border-color:#2b4662!important}
+img{max-width:100%;height:auto}
+@media(max-width:768px){
+ .container{padding-left:20px!important;padding-right:20px!important}
+ .hero,.project-hero{padding-left:20px!important;padding-right:20px!important}
+ .nav-back{padding:0 16px!important}
+ .hero-title{font-size:clamp(28px,8vw,46px)!important}
+ .section{padding:52px 0!important}
+ .hero-kpis{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+</style>
 </head>
 <body>
 
@@ -92,10 +150,8 @@
       <h2><i class="fa-brands fa-github" style="color:var(--imie-blue);margin-right:10px;"></i>Documentation & Code</h2>
       <div class="coming-soon-box">
         <div style="font-size:40px;">🚧</div>
-        <p>Le dépôt GitHub de ce projet sera disponible prochainement.<br>La documentation technique complète (schémas, procédures, rapport) sera publiée ici.</p>
-        <a href="#" class="btn btn-primary btn-sm" style="margin-top:20px;display:inline-flex;" style="opacity:0.5;pointer-events:none;">
-          <i class="fa-brands fa-github"></i> Voir sur GitHub
-        </a>
+        <p>Les éléments de documentation complémentaire (schémas, procédures et rapport technique) seront ajoutés à cette page au fil de l’évolution du portfolio.</p>
+        <span class="btn btn-outline btn-sm" style="margin-top:20px;display:inline-flex;opacity:.75;cursor:default;"><i class="fa-regular fa-clock"></i> Documentation complémentaire en préparation</span>
       </div>
     </div>
 
