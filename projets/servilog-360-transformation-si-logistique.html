@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="ServiLog 360 : avant-projet de transformation du système d'information logistique, modernisation WMS, portail client, SD-WAN et cybersécurité.">
+<title>ServiLog 360 — Transformation du SI Logistique | Ranguebaye Nantara</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+<style>
+:root{--sl-ink:#172b45;--sl-blue:#1769aa;--sl-muted:#5c6b7d;--sl-line:#dce5ef;--sl-bg:#f5f8fc}
+body{background:var(--sl-bg);color:#243247;font-family:Inter,Arial,sans-serif}
+.sl-hero{padding:125px 0 64px;background:linear-gradient(130deg,#102b50,#1769aa 58%,#0f766e);color:#fff}
+.sl-hero h1{font-size:clamp(2rem,4.5vw,3.5rem);line-height:1.1;max-width:920px;margin:18px 0}
+.sl-hero p{max-width:850px;color:#e3edf8;line-height:1.8;font-size:1.05rem}
+.sl-kicker,.sl-eyebrow{font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;font-weight:800;color:#8cc9ff}
+.sl-meta,.sl-tags{display:flex;flex-wrap:wrap;gap:9px;margin-top:22px}
+.sl-pill{border:1px solid rgba(255,255,255,.3);border-radius:30px;padding:7px 12px;font-size:.82rem;color:#eff6ff}
+.sl-wrap{max-width:1120px;margin:auto;padding:58px 22px}
+.sl-alt{background:#edf3f9}
+.sl-eyebrow{color:var(--sl-blue);margin-bottom:10px}
+.sl-wrap h2{font-size:clamp(1.5rem,3vw,2rem);color:var(--sl-ink);margin:0 0 16px}
+.sl-lead{color:var(--sl-muted);line-height:1.8;max-width:940px}
+.sl-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(225px,1fr));gap:16px;margin-top:24px}
+.sl-card{background:#fff;border:1px solid var(--sl-line);border-radius:14px;padding:21px;box-shadow:0 5px 20px rgba(20,45,75,.045)}
+.sl-card h3{margin:0 0 9px;color:#19466f;font-size:1rem}.sl-card p,.sl-card li{font-size:.9rem;line-height:1.7;color:var(--sl-muted)}
+.sl-card ul{padding-left:18px;margin:8px 0 0}
+.sl-flow{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;align-items:stretch;margin-top:26px}
+.sl-node{background:#fff;border:1px solid #cbd9e8;border-radius:12px;padding:17px 12px;text-align:center;position:relative}
+.sl-node b{display:block;color:#164b78;margin-bottom:7px}.sl-node span{font-size:.8rem;color:#607287;line-height:1.5}
+.sl-node:not(:last-child):after{content:"→";position:absolute;right:-14px;top:42%;z-index:2;color:#1769aa;font-weight:800;font-size:18px}
+.sl-table-wrap{overflow-x:auto;background:#fff;border:1px solid var(--sl-line);border-radius:12px;margin-top:20px}
+.sl-table{border-collapse:collapse;width:100%;min-width:680px;font-size:.88rem}
+.sl-table th,.sl-table td{text-align:left;padding:12px 14px;border-bottom:1px solid #e8edf3;vertical-align:top}
+.sl-table th{background:#173b63;color:#fff}.sl-table td{color:#536377}
+.sl-note{margin-top:22px;padding:18px 20px;border-left:4px solid #0f766e;background:#e8f7f4;border-radius:9px;color:#345d5a;font-size:.9rem;line-height:1.7}
+.sl-tags{margin-top:22px}.sl-tags span{background:#e8f1fb;color:#24527e;border-radius:30px;padding:6px 11px;font-size:.78rem;font-weight:700}
+.sl-back{display:inline-flex;margin-top:28px;color:var(--sl-blue);font-weight:700;text-decoration:none}
+@media(max-width:700px){.sl-hero{padding:105px 0 48px}.sl-wrap{padding:42px 18px}.sl-flow{grid-template-columns:repeat(2,1fr)}.sl-node:nth-child(2):after{display:none}}
+@media(max-width:460px){.sl-flow{grid-template-columns:1fr}.sl-node:after{display:none!important}}
+</style>
+</head>
+<body>
+<nav class="nav"><div class="container">
+<a href="../index.html" class="nav-logo">RN · Portfolio</a>
+<ul class="nav-links"><li><a href="../index.html#competences">Compétences</a></li><li><a href="../index.html#experience">Expérience</a></li><li><a href="../index.html#projets">Projets</a></li><li><a href="../index.html#formation">Formation</a></li><li><a href="../index.html#contact">Contact</a></li></ul>
+<div class="nav-burger" id="burger"><span></span><span></span><span></span></div></div></nav>
+<header class="sl-hero"><div class="container">
+<a href="../index.html#projets" style="color:#dbeafe;text-decoration:none;font-weight:700">← Retour aux projets</a>
+<div class="sl-kicker" style="margin-top:24px">Projet collectif · Mastère ERIS / EADL · Avant-projet</div>
+<h1>ServiLog 360 — Transformation du système d’information logistique</h1>
+<p>Étude d’avant-projet visant à moderniser le SI d’un prestataire logistique : évolution progressive du WMS, portail client temps réel, intégration par API, digitalisation des entrepôts, modernisation du WAN et renforcement de la cybersécurité.</p>
+<div class="sl-meta"><span class="sl-pill">Rôle : Analyste métier</span><span class="sl-pill">RNCP39781 · ERIS</span><span class="sl-pill">Projet collectif</span><span class="sl-pill">Étude de transformation SI</span></div>
+<div class="sl-tags"><span class="sl-pill">WMS</span><span class="sl-pill">API Management</span><span class="sl-pill">DataHub / BI</span><span class="sl-pill">SD-WAN</span><span class="sl-pill">IAM / MFA</span><span class="sl-pill">PCA / PRA</span></div>
+</div></header>
+<main>
+<section class="sl-wrap">
+<div class="sl-eyebrow">01 · Contexte et enjeux</div><h2>Un SI logistique à moderniser sans interrompre les opérations</h2>
+<p class="sl-lead">ServiLog Group est présenté dans le dossier comme un prestataire de logistique externalisée comptant environ 2 000 salariés, quatre entrepôts en France et un centre IT à Tunis. Son activité repose sur un WMS maison en Java, un ERP on-premise vieillissant, un portail client limité et un réseau MPLS coûteux. Le SI doit soutenir environ 20 000 commandes par jour tout en améliorant la traçabilité, la qualité de préparation et le respect des engagements de service.</p>
+<div class="sl-grid">
+<article class="sl-card"><h3>Performance opérationnelle</h3><p>Le dossier fait état d’un taux d’erreur de préparation de 1,8 %, de retards de livraison et d’une dépendance aux bons papier et aux exports Excel manuels.</p></article>
+<article class="sl-card"><h3>Visibilité client</h3><p>Les grands comptes attendent un suivi plus proche du temps réel des stocks, commandes, expéditions, indicateurs SLA et litiges.</p></article>
+<article class="sl-card"><h3>Infrastructure & sécurité</h3><p>Le datacenter centralisé est vieillissant, le MPLS représente environ 480 k€ par an et le dossier identifie des lacunes de segmentation, IAM/SSO, journalisation et PRA.</p></article>
+</div>
+</section>
+<section class="sl-alt"><div class="sl-wrap">
+<div class="sl-eyebrow">02 · Mon rôle dans l’équipe</div><h2>Analyse métier et formalisation des besoins</h2>
+<p class="sl-lead">Dans l’équipe projet, j’interviens comme analyste métier. Mon périmètre consiste à comprendre les usages logistiques, recueillir et structurer les besoins, analyser les processus existants et contribuer à la rédaction des exigences qui orientent les choix de la solution cible.</p>
+<div class="sl-grid">
+<article class="sl-card"><h3>Recueil des besoins</h3><p>Identifier les attentes des parties prenantes : direction, DSI, responsables d’entrepôt, préparateurs, qualité, support IT, RSSI et clients grands comptes.</p></article>
+<article class="sl-card"><h3>Analyse des processus</h3><p>Étudier les chaînes réception, stockage, picking, réassort, inventaire et expédition, ainsi que les échanges entre WMS, ERP, portail et transporteurs.</p></article>
+<article class="sl-card"><h3>Exigences fonctionnelles</h3><p>Formaliser les besoins de mobilité, de traçabilité, de visibilité temps réel, d’automatisation des KPI et d’interopérabilité via API.</p></article>
+</div>
+<div class="sl-note"><strong>Positionnement :</strong> il s’agit d’un dossier d’avant-projet collectif. La page présente les analyses, propositions et orientations de la cible, et ne prétend pas qu’un déploiement complet en production a déjà été réalisé.</div>
+</div></section>
+<section class="sl-wrap">
+<div class="sl-eyebrow">03 · Diagnostic de l’existant</div><h2>Les principaux irritants identifiés</h2>
+<div class="sl-table-wrap"><table class="sl-table"><thead><tr><th>Domaine</th><th>Situation décrite</th><th>Conséquence métier / SI</th></tr></thead><tbody>
+<tr><td>WMS</td><td>Application maison Java/JEE ancienne, monolithique, base unique et forte dette technique.</td><td>Maintenance difficile, lenteurs, faible évolutivité et absence de mobilité intégrée.</td></tr>
+<tr><td>Processus terrain</td><td>Picking sur papier, listes imprimées et ressaisies manuelles.</td><td>Erreurs, perte de temps et traçabilité incomplète.</td></tr>
+<tr><td>Portail client</td><td>Reporting Excel manuel, peu de données en temps réel et API limitées.</td><td>Visibilité insuffisante, incohérences et litiges plus longs à traiter.</td></tr>
+<tr><td>WAN / hébergement</td><td>Datacenter centralisé vieillissant et MPLS intersites coûteux.</td><td>Rigidité, dépendance au siège et coût d’exploitation élevé.</td></tr>
+<tr><td>Cybersécurité</td><td>Segmentation limitée, authentification hétérogène et journalisation incomplète.</td><td>Exposition accrue aux incidents et continuité à renforcer.</td></tr>
+</tbody></table></div>
+</section>
+<section class="sl-alt"><div class="sl-wrap">
+<div class="sl-eyebrow">04 · Vision de la solution cible</div><h2>Une transformation progressive autour de quatre piliers applicatifs</h2>
+<p class="sl-lead">Le dossier privilégie une modernisation par blocs afin de réduire le risque de transformation et de produire des résultats visibles sur un entrepôt pilote avant généralisation.</p>
+<div class="sl-grid">
+<article class="sl-card"><h3>WMS modernisé</h3><p>Refonte progressive en priorisant le picking, les réceptions et le réassort interne, puis extension aux autres processus logistiques.</p></article>
+<article class="sl-card"><h3>Portail client</h3><p>Suivi des stocks par entrepôt, commandes, expéditions, statuts transporteurs, KPI automatiques, exports et alertes personnalisables.</p></article>
+<article class="sl-card"><h3>API Management & DataHub / BI</h3><p>Connecter WMS, ERP, transporteurs, terminaux mobiles et portail ; centraliser les données opérationnelles et automatiser les indicateurs.</p></article>
+<article class="sl-card"><h3>Applications mobiles</h3><p>Terminaux PDA pour picking guidé, réception, contrôle qualité, réassort, transferts et inventaires, avec traçabilité des opérations.</p></article>
+</div>
+<div class="sl-flow" aria-label="Flux applicatif cible ServiLog 360">
+<div class="sl-node"><b>Terminaux mobiles</b><span>Réception · picking · inventaires</span></div>
+<div class="sl-node"><b>WMS modernisé</b><span>Stocks · préparation · expédition</span></div>
+<div class="sl-node"><b>API Management</b><span>Échanges sécurisés et interopérabilité</span></div>
+<div class="sl-node"><b>Portail client</b><span>Suivi · alertes · KPI · SLA</span></div>
+</div>
+<div class="sl-note"><strong>Socle de données :</strong> le DataHub / BI consolide les informations du WMS, de l’ERP et du transport pour alimenter les tableaux de bord et réduire les retraitements manuels.</div>
+</div></section>
+<section class="sl-wrap">
+<div class="sl-eyebrow">05 · Infrastructure, réseau et sécurité</div><h2>Moderniser le socle technique et maîtriser les transitions</h2>
+<div class="sl-grid">
+<article class="sl-card"><h3>WAN & SD-WAN</h3><p>Faire évoluer progressivement le MPLS vers un SD-WAN multi-sites, avec coexistence maîtrisée pendant la migration et amélioration de la flexibilité réseau.</p></article>
+<article class="sl-card"><h3>Architecture hybride</h3><p>Étudier un modèle combinant cloud et on-premise, en cohérence avec les contraintes de disponibilité et les arbitrages de la DSI.</p></article>
+<article class="sl-card"><h3>Identités & accès</h3><p>Renforcer IAM/SSO, authentification multifacteur, gestion des droits et traçabilité des accès aux données et applications.</p></article>
+<article class="sl-card"><h3>Segmentation & protection</h3><p>Clarifier les zones réseau, filtrer les flux, analyser les pare-feux et renforcer la protection contre les menaces telles que le ransomware.</p></article>
+<article class="sl-card"><h3>Supervision & journalisation</h3><p>Centraliser les journaux et améliorer la supervision de l’infrastructure et des services critiques afin de détecter plus tôt les incidents.</p></article>
+<article class="sl-card"><h3>Continuité d’activité</h3><p>Renforcer le PRA, les sauvegardes et les scénarios de reprise pour réduire la dépendance au datacenter central.</p></article>
+</div>
+</section>
+<section class="sl-alt"><div class="sl-wrap">
+<div class="sl-eyebrow">06 · Objectifs et trajectoire</div><h2>Des résultats mesurables et une mise en œuvre par étapes</h2>
+<div class="sl-table-wrap"><table class="sl-table"><thead><tr><th>Objectif du dossier</th><th>Indicateur cible envisagé</th><th>Horizon indiqué</th></tr></thead><tbody>
+<tr><td>Réduire les erreurs de préparation</td><td>Passer de 1,8 % à 0,5 %</td><td>18 mois</td></tr>
+<tr><td>Améliorer le niveau de service</td><td>Objectif SLA de 99,5 %</td><td>Moins de 12 mois pour les premiers résultats</td></tr>
+<tr><td>Automatiser les KPI</td><td>60 à 70 % des KPI automatisés</td><td>12 mois</td></tr>
+<tr><td>Réduire les coûts WAN</td><td>Économies réseau estimées dans le dossier à 100–150 k€ / an</td><td>Progressif</td></tr>
+<tr><td>Moderniser le WMS</td><td>Pilote et première version du portail client</td><td>Moins de 12 mois ; déploiement WMS complet estimé à 24–30 mois</td></tr>
+</tbody></table></div>
+<div class="sl-note">Le dossier mentionne une enveloppe programme de 3 M€ sur trois ans et des jalons Go / No Go tous les 6 à 9 mois. Les valeurs sont des objectifs et estimations de l’avant-projet, pas des résultats mesurés après déploiement.</div>
+</div></section>
+<section class="sl-wrap">
+<div class="sl-eyebrow">07 · Livrables et compétences mobilisées</div><h2>De l’analyse métier à la préparation de la transformation</h2>
+<div class="sl-grid">
+<article class="sl-card"><h3>Livrables d’étude</h3><ul><li>Contexte, périmètre et enjeux</li><li>Analyse QQOQCP et parties prenantes</li><li>Diagnostic applicatif et infrastructure</li><li>SWOT et analyse des risques</li><li>Objectifs SMART et indicateurs</li><li>Exigences et vision de la cible</li></ul></article>
+<article class="sl-card"><h3>Compétences mobilisées</h3><ul><li>Analyse des processus logistiques</li><li>Recueil et formalisation des besoins</li><li>Cartographie des parties prenantes</li><li>Rédaction d’exigences fonctionnelles</li><li>Compréhension d’architecture SI</li><li>Coordination métier / IT</li></ul></article>
+<article class="sl-card"><h3>Contraintes prises en compte</h3><ul><li>Disponibilité opérationnelle 24/7</li><li>Budget et jalons de décision</li><li>Conformité RGPD et traçabilité</li><li>Adoption des outils par les équipes</li><li>Transition MPLS / SD-WAN et hybride</li></ul></article>
+</div>
+<a class="sl-back" href="../index.html#projets">← Retour à l’ensemble des projets</a>
+</section>
+</main>
+<script src="../assets/js/main.js"></script>
+</body></html>
