@@ -35,6 +35,10 @@ body{background:var(--sl-bg);color:#243247;font-family:Inter,Arial,sans-serif}
 .sl-note{margin-top:22px;padding:18px 20px;border-left:4px solid #0f766e;background:#e8f7f4;border-radius:9px;color:#345d5a;font-size:.9rem;line-height:1.7}
 .sl-tags{margin-top:22px}.sl-tags span{background:#e8f1fb;color:#24527e;border-radius:30px;padding:6px 11px;font-size:.78rem;font-weight:700}
 .sl-back{display:inline-flex;margin-top:28px;color:var(--sl-blue);font-weight:700;text-decoration:none}
+.sl-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.sl-actions a{display:inline-flex;align-items:center;gap:9px;padding:12px 17px;border-radius:9px;text-decoration:none;font-size:.88rem;font-weight:800}
+.sl-btn-light{background:#fff;color:#174b78}.sl-btn-outline{border:1px solid #c9def1;color:#fff}
+.sl-step{border-left:3px solid #1769aa;padding:2px 0 2px 17px;margin:17px 0}.sl-step b{color:#19466f}.sl-step p{margin:5px 0;color:var(--sl-muted);font-size:.9rem;line-height:1.7}
 @media(max-width:700px){.sl-hero{padding:105px 0 48px}.sl-wrap{padding:42px 18px}.sl-flow{grid-template-columns:repeat(2,1fr)}.sl-node:nth-child(2):after{display:none}}
 @media(max-width:460px){.sl-flow{grid-template-columns:1fr}.sl-node:after{display:none!important}}
 </style>
@@ -49,6 +53,7 @@ body{background:var(--sl-bg);color:#243247;font-family:Inter,Arial,sans-serif}
 <div class="sl-kicker" style="margin-top:24px">Projet collectif · Mastère ERIS / EADL · Avant-projet</div>
 <h1>ServiLog 360 — Transformation du système d’information logistique</h1>
 <p>Étude d’avant-projet visant à moderniser le SI d’un prestataire logistique : évolution progressive du WMS, portail client temps réel, intégration par API, digitalisation des entrepôts, modernisation du WAN et renforcement de la cybersécurité.</p>
+<div class="sl-actions"><a class="sl-btn-light" href="Avant%20Projet%20Servilog.pdf" target="_blank" rel="noopener">📄 Consulter le dossier PDF</a><a class="sl-btn-outline" href="Avant%20Projet%20Servilog.pdf" download>Télécharger le dossier ↓</a></div>
 <div class="sl-meta"><span class="sl-pill">Rôle : Analyste métier</span><span class="sl-pill">RNCP39781 · ERIS</span><span class="sl-pill">Projet collectif</span><span class="sl-pill">Étude de transformation SI</span></div>
 <div class="sl-tags"><span class="sl-pill">WMS</span><span class="sl-pill">API Management</span><span class="sl-pill">DataHub / BI</span><span class="sl-pill">SD-WAN</span><span class="sl-pill">IAM / MFA</span><span class="sl-pill">PCA / PRA</span></div>
 </div></header>
@@ -83,7 +88,22 @@ body{background:var(--sl-bg);color:#243247;font-family:Inter,Arial,sans-serif}
 </tbody></table></div>
 </section>
 <section class="sl-alt"><div class="sl-wrap">
-<div class="sl-eyebrow">04 · Vision de la solution cible</div><h2>Une transformation progressive autour de quatre piliers applicatifs</h2>
+<div class="sl-eyebrow">04 · Problématique et résolution proposée</div><h2>Passer d’un SI fragmenté à une chaîne logistique intégrée</h2>
+<p class="sl-lead">La problématique centrale est de moderniser les outils et les infrastructures sans interrompre une activité logistique 24/7. La réponse retenue dans l’avant-projet est le scénario B, une transformation intermédiaire et hybride : traiter les irritants les plus pénalisants en priorité, conserver une coexistence temporaire avec l’existant et valider les résultats par étapes.</p>
+<div class="sl-grid">
+<article class="sl-card"><h3>1. Fiabiliser les opérations</h3><p>Remplacer progressivement les listes papier par des parcours mobiles guidés. Le scan, la vérification et la validation à chaque étape doivent fiabiliser la réception, le picking et les mouvements de stock.</p></article>
+<article class="sl-card"><h3>2. Rendre les données cohérentes</h3><p>Exposer les services du WMS par des API standardisées, connecter l’ERP, les transporteurs et les applications mobiles, puis consolider les données dans le DataHub / BI.</p></article>
+<article class="sl-card"><h3>3. Restaurer la visibilité client</h3><p>Connecter le portail au WMS et au DataHub pour présenter les stocks, commandes, expéditions, KPI et alertes sans dépendre des extractions Excel manuelles.</p></article>
+<article class="sl-card"><h3>4. Réduire les risques SI</h3><p>Moderniser progressivement le WAN vers le SD-WAN, renforcer la segmentation, l’IAM/SSO et le MFA, centraliser les journaux et formaliser les scénarios PCA/PRA.</p></article>
+</div>
+<div class="sl-step"><b>Étape 1 — Cadrage et sécurisation de l’existant</b><p>Cartographier les flux et dépendances, préciser les exigences, établir les indicateurs de référence, prioriser les risques et préparer les environnements de transition.</p></div>
+<div class="sl-step"><b>Étape 2 — Pilote métier</b><p>Moderniser en premier le picking et la réception sur un entrepôt pilote, équiper les opérateurs de terminaux mobiles et recueillir les retours des utilisateurs.</p></div>
+<div class="sl-step"><b>Étape 3 — Ouverture applicative</b><p>Mettre en place les API et le DataHub, puis livrer une première version du portail client avec les indicateurs et les fonctions de suivi prioritaires.</p></div>
+<div class="sl-step"><b>Étape 4 — Extension et industrialisation</b><p>Étendre les blocs WMS, les usages mobiles et le portail aux autres sites ; accompagner la coexistence MPLS / SD-WAN et on-premise / cloud avant généralisation.</p></div>
+<div class="sl-note"><strong>Pourquoi le scénario B ?</strong> Le scénario A corrige peu de problèmes structurels ; le scénario C concentre davantage de risques, de coûts et de délais. Le scénario B recherche un compromis entre valeur métier, maîtrise du risque, budget et capacité d’adoption.</div>
+</div></section>
+<section class="sl-wrap">
+<div class="sl-eyebrow">05 · Vision de la solution cible</div><h2>Une transformation progressive autour de quatre piliers applicatifs</h2>
 <p class="sl-lead">Le dossier privilégie une modernisation par blocs afin de réduire le risque de transformation et de produire des résultats visibles sur un entrepôt pilote avant généralisation.</p>
 <div class="sl-grid">
 <article class="sl-card"><h3>WMS modernisé</h3><p>Refonte progressive en priorisant le picking, les réceptions et le réassort interne, puis extension aux autres processus logistiques.</p></article>
@@ -100,7 +120,8 @@ body{background:var(--sl-bg);color:#243247;font-family:Inter,Arial,sans-serif}
 <div class="sl-note"><strong>Socle de données :</strong> le DataHub / BI consolide les informations du WMS, de l’ERP et du transport pour alimenter les tableaux de bord et réduire les retraitements manuels.</div>
 </div></section>
 <section class="sl-wrap">
-<div class="sl-eyebrow">05 · Infrastructure, réseau et sécurité</div><h2>Moderniser le socle technique et maîtriser les transitions</h2>
+<div class="sl-eyebrow">06 · Infrastructure, réseau et sécurité</div><h2>Moderniser le socle technique et maîtriser les transitions</h2>
+<p class="sl-lead">La cible technique s’appuie sur un réseau multi-sites plus souple et une sécurité cohérente entre les sites, les services cloud et les applications métier. Le schéma d’infrastructure du dossier présente le principe de remplacement progressif du MPLS par le SD-WAN et l’ouverture vers un modèle hybride. Les choix détaillés restent à valider pendant la conception et les études techniques.</p>
 <div class="sl-grid">
 <article class="sl-card"><h3>WAN & SD-WAN</h3><p>Faire évoluer progressivement le MPLS vers un SD-WAN multi-sites, avec coexistence maîtrisée pendant la migration et amélioration de la flexibilité réseau.</p></article>
 <article class="sl-card"><h3>Architecture hybride</h3><p>Étudier un modèle combinant cloud et on-premise, en cohérence avec les contraintes de disponibilité et les arbitrages de la DSI.</p></article>
@@ -111,7 +132,7 @@ body{background:var(--sl-bg);color:#243247;font-family:Inter,Arial,sans-serif}
 </div>
 </section>
 <section class="sl-alt"><div class="sl-wrap">
-<div class="sl-eyebrow">06 · Objectifs et trajectoire</div><h2>Des résultats mesurables et une mise en œuvre par étapes</h2>
+<div class="sl-eyebrow">07 · Objectifs et trajectoire</div><h2>Des résultats mesurables et une mise en œuvre par étapes</h2>
 <div class="sl-table-wrap"><table class="sl-table"><thead><tr><th>Objectif du dossier</th><th>Indicateur cible envisagé</th><th>Horizon indiqué</th></tr></thead><tbody>
 <tr><td>Réduire les erreurs de préparation</td><td>Passer de 1,8 % à 0,5 %</td><td>18 mois</td></tr>
 <tr><td>Améliorer le niveau de service</td><td>Objectif SLA de 99,5 %</td><td>Moins de 12 mois pour les premiers résultats</td></tr>
@@ -122,7 +143,7 @@ body{background:var(--sl-bg);color:#243247;font-family:Inter,Arial,sans-serif}
 <div class="sl-note">Le dossier mentionne une enveloppe programme de 3 M€ sur trois ans et des jalons Go / No Go tous les 6 à 9 mois. Les valeurs sont des objectifs et estimations de l’avant-projet, pas des résultats mesurés après déploiement.</div>
 </div></section>
 <section class="sl-wrap">
-<div class="sl-eyebrow">07 · Livrables et compétences mobilisées</div><h2>De l’analyse métier à la préparation de la transformation</h2>
+<div class="sl-eyebrow">08 · Livrables et compétences mobilisées</div><h2>De l’analyse métier à la préparation de la transformation</h2>
 <div class="sl-grid">
 <article class="sl-card"><h3>Livrables d’étude</h3><ul><li>Contexte, périmètre et enjeux</li><li>Analyse QQOQCP et parties prenantes</li><li>Diagnostic applicatif et infrastructure</li><li>SWOT et analyse des risques</li><li>Objectifs SMART et indicateurs</li><li>Exigences et vision de la cible</li></ul></article>
 <article class="sl-card"><h3>Compétences mobilisées</h3><ul><li>Analyse des processus logistiques</li><li>Recueil et formalisation des besoins</li><li>Cartographie des parties prenantes</li><li>Rédaction d’exigences fonctionnelles</li><li>Compréhension d’architecture SI</li><li>Coordination métier / IT</li></ul></article>
